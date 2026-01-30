@@ -1,0 +1,258 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { color: #fff; }
+a { color: #fff; text-decoration: none; }
+p { color: #fff; }
+img { max-width: 100%; }
+
+/* Buttons & Inputs */
+.btn {
+    display: inline-block;
+    background: #e50914;
+    color: #fff;
+    padding: 0.6rem 1.5rem;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 500;
+}
+.btn:hover { background: #c11119; }
+
+.btn-red-sm {
+    background: #e50914;
+    padding: 7px 17px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.btn-xl {
+    font-size: 1.5rem;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+}
+
+/* Language Dropdown */
+.lang-btn {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #777;
+    padding: 6px 20px;
+    border-radius: 4px;
+    margin-right: 1rem;
+}
+
+/* HEADER / HERO */
+.showcase {
+    width: 100%;
+    min-height: 100vh; /* Full screen height */
+    position: relative;
+    background: url('images/header-image.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* Dark overlay + Top Gradient */
+.showcase::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0, rgba(0,0,0,0) 60%, rgba(0,0,0,0.8) 100%);
+    z-index: 1;
+}
+
+.showcase-top {
+    position: relative; z-index: 2;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%; /* Center alignment like real site */
+}
+
+.logo { width: 150px; } /* Adjust strictly for the N logo if needed */
+
+.showcase-content {
+    position: relative; z-index: 2;
+    margin-top: auto; margin-bottom: auto; /* Vertically Center */
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.showcase-content h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+.showcase-content p { font-size: 1.2rem; font-weight: 400; margin-bottom: 1rem; }
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 1rem;
+}
+.input-group input {
+    min-width: 350px;
+    padding: 1rem;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid #555;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Curved Bottom Border Effect */
+.curve-div {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3rem;
+    background: radial-gradient(50% 1000% at 50% 100%, #000 98%, #0000 100%);
+    /* This creates a curved cut out if background is black, but we want a red line */
+    /* Alternative simple red curve line simulation: */
+    border-top: 4px solid #222;
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.1); /* Stretch it out */
+    z-index: 2;
+    background: #000;
+}
+
+/* TRENDING SECTION */
+.trending {
+    padding: 4rem 10%;
+}
+.trending h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+.scrolling-wrapper {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.movie-card {
+    min-width: 200px;
+    position: relative;
+    transition: transform 0.2s;
+    display: flex;
+    align-items: flex-end;
+}
+.movie-card:hover { transform: scale(1.05); }
+.movie-card img {
+    width: 150px;
+    border-radius: 8px;
+    margin-left: 30px; /* Make space for the number */
+}
+.rank {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    font-size: 6rem;
+    font-weight: 900;
+    color: #000;
+    -webkit-text-stroke: 2px #555; /* Outline effect */
+    text-shadow: 2px 2px 4px #000;
+    line-height: 0.8;
+}
+
+/* MORE REASONS SECTION */
+.reasons { padding: 2rem 10%; }
+.reasons h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.reason-card {
+    background: linear-gradient(149deg, #192145 0%, #210e17 99%);
+    padding: 1.5rem;
+    border-radius: 16px;
+    position: relative;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+.reason-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.reason-card p { color: #ccc; font-size: 1rem; }
+.reason-card .icon {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    font-size: 3rem;
+}
+
+/* FAQ SECTION */
+.faq { padding: 4rem 10%; text-align: center; }
+.faq h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: left; }
+
+.accordion { width: 100%; }
+.accordion li { margin-bottom: 10px; }
+
+details { background: #2d2d2d; margin-bottom: 10px; }
+summary {
+    padding: 24px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    transition: background 0.2s;
+}
+summary:hover { background: #414141; }
+summary span { font-size: 2rem; font-weight: 300; }
+.content {
+    padding: 24px;
+    background: #2d2d2d;
+    border-top: 1px solid #000;
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+.ready-text-bottom { margin: 2rem 0 1rem; font-size: 1.2rem; }
+
+/* FOOTER */
+.footer {
+    padding: 4rem 10%;
+    color: #b3b3b3;
+}
+.footer a { color: #b3b3b3; text-decoration: underline; font-size: 0.9rem; }
+.footer p { color: #b3b3b3; margin-bottom: 1.5rem; }
+
+.footer-cols {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.footer li { margin-bottom: 10px; list-style: none; }
+.copyright { margin-top: 1rem; font-size: 0.9rem; }
+
+/* Responsive basics */
+@media(max-width: 960px) {
+    .reasons-grid { grid-template-columns: repeat(2, 1fr); }
+    .showcase-content h1 { font-size: 2.5rem; }
+}
+@media(max-width: 600px) {
+    .reasons-grid { grid-template-columns: 1fr; }
+    .footer-cols { grid-template-columns: 1fr 1fr; }
+}
