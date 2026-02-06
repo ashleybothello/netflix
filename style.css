@@ -17,6 +17,19 @@ a { color: #fff; text-decoration: none; }
 p { color: #fff; }
 img { max-width: 100%; }
 
+/* --- LANGUAGE SWITCH LOGIC (PURE CSS) --- */
+/* 1. Hide the Checkbox */
+#lang-toggle { display: none; }
+
+/* 2. Default State: Show English, Hide Hindi */
+.lang-en { display: inline; }
+.lang-hi { display: none; }
+
+/* 3. Checked State: Hide English, Show Hindi */
+/* This selector means: "When toggle is checked, look at any element inside body that has class .lang-en and hide it" */
+#lang-toggle:checked ~ * .lang-en { display: none !important; }
+#lang-toggle:checked ~ * .lang-hi { display: inline !important; }
+
 /* Buttons & Inputs */
 .btn {
     display: inline-block;
@@ -46,7 +59,7 @@ img { max-width: 100%; }
     align-items: center;
 }
 
-/* Language Dropdown */
+/* Language Button Style */
 .lang-btn {
     background: transparent;
     color: #fff;
@@ -54,12 +67,16 @@ img { max-width: 100%; }
     padding: 6px 20px;
     border-radius: 4px;
     margin-right: 1rem;
+    cursor: pointer; /* Makes it look clickable */
+    user-select: none;
+    font-size: 0.9rem;
 }
+.lang-btn:hover { background: rgba(255,255,255,0.1); }
 
 /* HEADER / HERO */
 .showcase {
     width: 100%;
-    min-height: 100vh; /* Full screen height */
+    min-height: 100vh;
     position: relative;
     background: url('images/header-image.jpg') no-repeat center center/cover;
     display: flex;
@@ -67,7 +84,6 @@ img { max-width: 100%; }
     justify-content: flex-start;
 }
 
-/* Dark overlay + Top Gradient */
 .showcase::after {
     content: '';
     position: absolute;
@@ -83,14 +99,20 @@ img { max-width: 100%; }
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 10%; /* Center alignment like real site */
+    padding: 0 10%;
 }
 
-.logo { width: 150px; } /* Adjust strictly for the N logo if needed */
+.logo { width: 150px; }
+
+/* Flex container for the top right buttons */
+.btn-container {
+    display: flex;
+    align-items: center;
+}
 
 .showcase-content {
     position: relative; z-index: 2;
-    margin-top: auto; margin-bottom: auto; /* Vertically Center */
+    margin-top: auto; margin-bottom: auto;
     text-align: center;
     padding: 0 1rem;
 }
@@ -126,19 +148,15 @@ img { max-width: 100%; }
     width: 100%;
     height: 3rem;
     background: radial-gradient(50% 1000% at 50% 100%, #000 98%, #0000 100%);
-    /* This creates a curved cut out if background is black, but we want a red line */
-    /* Alternative simple red curve line simulation: */
-    border-top: 4px solid #222;
-    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-    transform: scaleX(1.1); /* Stretch it out */
     z-index: 2;
     background: #000;
+    border-top: 4px solid #222;
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.1);
 }
 
 /* TRENDING SECTION */
-.trending {
-    padding: 4rem 10%;
-}
+.trending { padding: 4rem 10%; }
 .trending h2 { font-size: 1.5rem; margin-bottom: 1rem; }
 
 .scrolling-wrapper {
@@ -158,7 +176,7 @@ img { max-width: 100%; }
 .movie-card img {
     width: 150px;
     border-radius: 8px;
-    margin-left: 30px; /* Make space for the number */
+    margin-left: 30px;
 }
 .rank {
     position: absolute;
@@ -167,7 +185,7 @@ img { max-width: 100%; }
     font-size: 6rem;
     font-weight: 900;
     color: #000;
-    -webkit-text-stroke: 2px #555; /* Outline effect */
+    -webkit-text-stroke: 2px #555;
     text-shadow: 2px 2px 4px #000;
     line-height: 0.8;
 }
@@ -231,10 +249,7 @@ summary span { font-size: 2rem; font-weight: 300; }
 .ready-text-bottom { margin: 2rem 0 1rem; font-size: 1.2rem; }
 
 /* FOOTER */
-.footer {
-    padding: 4rem 10%;
-    color: #b3b3b3;
-}
+.footer { padding: 4rem 10%; color: #b3b3b3; }
 .footer a { color: #b3b3b3; text-decoration: underline; font-size: 0.9rem; }
 .footer p { color: #b3b3b3; margin-bottom: 1.5rem; }
 

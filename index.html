@@ -8,25 +8,44 @@
 </head>
 <body>
 
+    <input type="checkbox" id="lang-toggle">
+
     <header class="showcase">
         <div class="showcase-top">
             <img src="images/logo.png" alt="Netflix Logo" class="logo">
-            <div>
-                <select class="lang-btn">
-                    <option>English</option>
-                    <option>Hindi</option>
-                </select>
-                <a href="#" class="btn btn-red-sm">Sign In</a>
+            <div class="btn-container">
+                <label for="lang-toggle" class="lang-btn">
+                    <span class="lang-en">🌐 English</span>
+                    <span class="lang-hi">🌐 हिन्दी</span>
+                    <span class="arrow">▼</span>
+                </label>
+                
+                <a href="#" class="btn btn-red-sm">
+                    <span class="lang-en">Sign In</span>
+                    <span class="lang-hi">साइन इन करें</span>
+                </a>
             </div>
         </div>
         
         <div class="showcase-content">
-            <h1>Unlimited movies, TV shows and more</h1>
-            <p>Starts at ₹149. Cancel at any time.</p>
-            <p class="ready-text">Ready to watch? Enter your email to create or restart your membership.</p>
+            <h1>
+                <span class="lang-en">Unlimited movies, TV shows and more</span>
+                <span class="lang-hi">अनलिमिटेड फिल्में, टीवी शो और बहुत कुछ</span>
+            </h1>
+            <p>
+                <span class="lang-en">Starts at ₹149. Cancel at any time.</span>
+                <span class="lang-hi">₹149 से शुरू। जब चाहें कैंसिल करें।</span>
+            </p>
+            <p class="ready-text">
+                <span class="lang-en">Ready to watch? Enter your email to create or restart your membership.</span>
+                <span class="lang-hi">देखने के लिए तैयार हैं? अपनी मेंबरशिप बनाने या रीस्टार्ट करने के लिए अपना ईमेल एड्रेस डालें।</span>
+            </p>
             <div class="input-group">
                 <input type="email" placeholder="Email address">
-                <button class="btn btn-xl">Get Started ></button>
+                <button class="btn btn-xl">
+                    <span class="lang-en">Get Started ></span>
+                    <span class="lang-hi">शुरू करें ></span>
+                </button>
             </div>
         </div>
         
@@ -34,7 +53,10 @@
     </header>
 
     <section class="trending">
-        <h2>Trending Now</h2>
+        <h2>
+            <span class="lang-en">Trending Now</span>
+            <span class="lang-hi">अभी ट्रेंडिंग में</span>
+        </h2>
         <div class="scrolling-wrapper">
             <div class="movie-card">
                 <span class="rank">1</span>
@@ -60,100 +82,172 @@
     </section>
 
     <section class="reasons">
-        <h2>More reasons to join</h2>
+        <h2>
+            <span class="lang-en">More reasons to join</span>
+            <span class="lang-hi">ज्वाइन करने के और भी कारण</span>
+        </h2>
         <div class="reasons-grid">
             <div class="reason-card">
-                <h3>Enjoy on your TV</h3>
-                <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                <h3>
+                    <span class="lang-en">Enjoy on your TV</span>
+                    <span class="lang-hi">अपने टीवी पर आनंद लें</span>
+                </h3>
+                <p>
+                    <span class="lang-en">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</span>
+                    <span class="lang-hi">स्मार्ट टीवी, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray प्लेयर और अन्य पर देखें।</span>
+                </p>
                 <div class="icon">📺</div>
             </div>
             <div class="reason-card">
-                <h3>Download your shows to watch offline</h3>
-                <p>Save your favourites easily and always have something to watch.</p>
+                <h3>
+                    <span class="lang-en">Download your shows to watch offline</span>
+                    <span class="lang-hi">ऑफ़लाइन देखने के लिए अपने शो डाउनलोड करें</span>
+                </h3>
+                <p>
+                    <span class="lang-en">Save your favourites easily and always have something to watch.</span>
+                    <span class="lang-hi">अपने पसंदीदा सेव करें और हमेशा देखने के लिए कुछ न कुछ रखें।</span>
+                </p>
                 <div class="icon">⬇️</div>
             </div>
             <div class="reason-card">
-                <h3>Watch everywhere</h3>
-                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                <h3>
+                    <span class="lang-en">Watch everywhere</span>
+                    <span class="lang-hi">हर जगह देखें</span>
+                </h3>
+                <p>
+                    <span class="lang-en">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
+                    <span class="lang-hi">अपने फोन, टैबलेट, लैपटॉप और टीवी पर अनलिमिटेड फिल्में और टीवी शो स्ट्रीम करें।</span>
+                </p>
                 <div class="icon">🔭</div>
             </div>
             <div class="reason-card">
-                <h3>Create profiles for kids</h3>
-                <p>Send kids on adventures with their favourite characters in a space made just for them.</p>
+                <h3>
+                    <span class="lang-en">Create profiles for kids</span>
+                    <span class="lang-hi">बच्चों के लिए प्रोफाइल बनाएं</span>
+                </h3>
+                <p>
+                    <span class="lang-en">Send kids on adventures with their favourite characters in a space made just for them.</span>
+                    <span class="lang-hi">बच्चों को उनके पसंदीदा पात्रों के साथ एडवेंचर पर भेजें - एक ऐसी जगह जो सिर्फ उनके लिए बनी है।</span>
+                </p>
                 <div class="icon">😊</div>
             </div>
         </div>
     </section>
 
     <section class="faq">
-        <h2>Frequently Asked Questions</h2>
+        <h2>
+            <span class="lang-en">Frequently Asked Questions</span>
+            <span class="lang-hi">अक्सर पूछे जाने वाले सवाल</span>
+        </h2>
         <ul class="accordion">
             <li>
                 <details>
-                    <summary>What is Netflix? <span>+</span></summary>
-                    <div class="content">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more on thousands of internet-connected devices.</div>
+                    <summary>
+                        <span class="lang-en">What is Netflix?</span>
+                        <span class="lang-hi">नेटफ्लिक्स क्या है?</span>
+                        <span>+</span>
+                    </summary>
+                    <div class="content">
+                        <span class="lang-en">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more on thousands of internet-connected devices.</span>
+                        <span class="lang-hi">नेटफ्लिक्स एक स्ट्रीमिंग सर्विस है जो हजारों इंटरनेट-कनेक्टेड डिवाइसों पर तरह-तरह के अवॉर्ड विनिंग टीवी शो, फिल्में, एनीमे, डॉक्युमेंट्री और बहुत कुछ ऑफर करती है।</span>
+                    </div>
                 </details>
             </li>
             <li>
                 <details>
-                    <summary>How much does Netflix cost? <span>+</span></summary>
-                    <div class="content">Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</div>
+                    <summary>
+                        <span class="lang-en">How much does Netflix cost?</span>
+                        <span class="lang-hi">नेटफ्लिक्स का दाम कितना है?</span>
+                        <span>+</span>
+                    </summary>
+                    <div class="content">
+                        <span class="lang-en">Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</span>
+                        <span class="lang-hi">अपने स्मार्टफोन, टैबलेट, स्मार्ट टीवी, लैपटॉप या स्ट्रीमिंग डिवाइस पर नेटफ्लिक्स देखें, सब कुछ एक फिक्स मंथली फीस पर। प्लान ₹149 से ₹649 प्रति महीना तक हैं। कोई एक्स्ट्रा कॉस्ट नहीं, कोई कॉन्ट्रैक्ट नहीं।</span>
+                    </div>
                 </details>
             </li>
             <li>
                 <details>
-                    <summary>Where can I watch? <span>+</span></summary>
-                    <div class="content">Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app.</div>
+                    <summary>
+                        <span class="lang-en">Where can I watch?</span>
+                        <span class="lang-hi">मैं कहां देख सकता/सकती हूं?</span>
+                        <span>+</span>
+                    </summary>
+                    <div class="content">
+                        <span class="lang-en">Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app.</span>
+                        <span class="lang-hi">कहीं भी, कभी भी देखें। अपने पर्सनल कंप्यूटर पर netflix.com पर वेब पर तुरंत देखने के लिए अपने नेटफ्लिक्स अकाउंट से साइन इन करें या किसी भी इंटरनेट-कनेक्टेड डिवाइस पर जो नेटफ्लिक्स ऐप ऑफर करता है।</span>
+                    </div>
                 </details>
             </li>
             <li>
                 <details>
-                    <summary>How do I cancel? <span>+</span></summary>
-                    <div class="content">Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</div>
+                    <summary>
+                        <span class="lang-en">How do I cancel?</span>
+                        <span class="lang-hi">मैं कैंसिल कैसे करूं?</span>
+                        <span>+</span>
+                    </summary>
+                    <div class="content">
+                        <span class="lang-en">Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</span>
+                        <span class="lang-hi">नेटफ्लिक्स फ्लेक्सिबल है। कोई परेशान करने वाले कॉन्ट्रैक्ट नहीं और कोई कमिटमेंट नहीं। आप आसानी से दो क्लिक में अपना अकाउंट ऑनलाइन कैंसिल कर सकते हैं। कोई कैंसिल फीस नहीं है - अपना अकाउंट कभी भी शुरू या बंद करें।</span>
+                    </div>
                 </details>
             </li>
         </ul>
         
-        <p class="ready-text-bottom">Ready to watch? Enter your email to create or restart your membership.</p>
+        <p class="ready-text-bottom">
+            <span class="lang-en">Ready to watch? Enter your email to create or restart your membership.</span>
+            <span class="lang-hi">देखने के लिए तैयार हैं? अपनी मेंबरशिप बनाने या रीस्टार्ट करने के लिए अपना ईमेल एड्रेस डालें।</span>
+        </p>
         <div class="input-group">
             <input type="email" placeholder="Email address">
-            <button class="btn btn-xl">Get Started ></button>
+            <button class="btn btn-xl">
+                <span class="lang-en">Get Started ></span>
+                <span class="lang-hi">शुरू करें ></span>
+            </button>
         </div>
     </section>
 
     <footer class="footer">
-        <p>Questions? Call 000-800-919-1694</p>
+        <p>
+            <span class="lang-en">Questions? Call 000-800-919-1694</span>
+            <span class="lang-hi">सवाल? 000-800-919-1694 पर कॉल करें</span>
+        </p>
         <div class="footer-cols">
             <ul>
-                <li><a href="#">FAQ</a></li>
-                <li><a href="#">Investor Relations</a></li>
-                <li><a href="#">Privacy</a></li>
-                <li><a href="#">Speed Test</a></li>
+                <li><a href="#"><span class="lang-en">FAQ</span><span class="lang-hi">FAQ</span></a></li>
+                <li><a href="#"><span class="lang-en">Investor Relations</span><span class="lang-hi">इन्वेस्टर संबंध</span></a></li>
+                <li><a href="#"><span class="lang-en">Privacy</span><span class="lang-hi">प्राइवेसी</span></a></li>
+                <li><a href="#"><span class="lang-en">Speed Test</span><span class="lang-hi">स्पीड टेस्ट</span></a></li>
             </ul>
             <ul>
-                <li><a href="#">Help Centre</a></li>
-                <li><a href="#">Jobs</a></li>
-                <li><a href="#">Cookie Preferences</a></li>
-                <li><a href="#">Legal Notices</a></li>
+                <li><a href="#"><span class="lang-en">Help Centre</span><span class="lang-hi">सहायता केंद्र</span></a></li>
+                <li><a href="#"><span class="lang-en">Jobs</span><span class="lang-hi">नौकरियां</span></a></li>
+                <li><a href="#"><span class="lang-en">Cookie Preferences</span><span class="lang-hi">कुकी प्रेफरेंस</span></a></li>
+                <li><a href="#"><span class="lang-en">Legal Notices</span><span class="lang-hi">कानूनी सूचनाएं</span></a></li>
             </ul>
             <ul>
-                <li><a href="#">Account</a></li>
-                <li><a href="#">Ways to Watch</a></li>
-                <li><a href="#">Corporate Information</a></li>
-                <li><a href="#">Only on Netflix</a></li>
+                <li><a href="#"><span class="lang-en">Account</span><span class="lang-hi">अकाउंट</span></a></li>
+                <li><a href="#"><span class="lang-en">Ways to Watch</span><span class="lang-hi">देखने के तरीके</span></a></li>
+                <li><a href="#"><span class="lang-en">Corporate Information</span><span class="lang-hi">कॉरपोरेट जानकारी</span></a></li>
+                <li><a href="#"><span class="lang-en">Only on Netflix</span><span class="lang-hi">सिर्फ नेटफ्लिक्स पर</span></a></li>
             </ul>
             <ul>
-                <li><a href="#">Media Centre</a></li>
-                <li><a href="#">Terms of Use</a></li>
-                <li><a href="#">Contact Us</a></li>
+                <li><a href="#"><span class="lang-en">Media Centre</span><span class="lang-hi">मीडिया केंद्र</span></a></li>
+                <li><a href="#"><span class="lang-en">Terms of Use</span><span class="lang-hi">उपयोग की शर्तें</span></a></li>
+                <li><a href="#"><span class="lang-en">Contact Us</span><span class="lang-hi">संपर्क करें</span></a></li>
             </ul>
         </div>
         
-        <select class="lang-btn">
-            <option>English</option>
-            <option>Hindi</option>
-        </select>
-        <p class="copyright">Netflix India</p>
+        <label for="lang-toggle" class="lang-btn">
+            <span class="lang-en">🌐 English</span>
+            <span class="lang-hi">🌐 हिन्दी</span>
+            <span class="arrow">▼</span>
+        </label>
+
+        <p class="copyright">
+            <span class="lang-en">Netflix India</span>
+            <span class="lang-hi">नेटफ्लिक्स भारत</span>
+        </p>
     </footer>
 
 </body>
